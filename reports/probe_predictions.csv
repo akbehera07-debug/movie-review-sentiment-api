@@ -1,0 +1,17 @@
+category,label,review,baseline
+negation,1,This is not a bad film at all.,0
+negation,0,I can't say I enjoyed a single minute of it.,1
+negation,1,Not once did I feel like checking my phone.,1
+negation,0,The movie is neither funny nor clever.,0
+negation,1,"I didn't expect to love it, but I couldn't stop watching.",1
+negation,0,It never becomes the thriller it promises to be.,1
+sarcasm,0,"Great, another two hours of my life I will never get back.",1
+sarcasm,0,"Oh sure, because what this story really needed was a fifth car chase.",0
+sarcasm,0,"Brilliant casting, if the goal was to put the audience to sleep.",0
+sarcasm,0,I loved the part where it finally ended.,1
+sarcasm,0,A masterpiece of how to waste a good budget.,0
+sarcasm,0,Congratulations to the writers for finding every cliche in one go.,0
+mixed,1,"The first half drags and the effects look cheap, yet the ending is so moving that I would happily watch it again.",0
+mixed,0,"Beautiful photography, a wonderful score and a talented cast, all wasted on a script that goes nowhere.",0
+mixed,1,I went in expecting a disaster after reading the awful reviews. They were wrong.,0
+mixed,0,I wanted to love this. The trailer was excellent and the director has done great work before. Not this time.,1

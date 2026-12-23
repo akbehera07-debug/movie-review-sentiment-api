@@ -1,0 +1,8 @@
+{
+  "raw_rows": 50000,
+  "conflicting_label_rows": 0,
+  "rows_after_cleaning": 49578,
+  "train": 39662,
+  "val": 4958,
+  "test": 4958
+}
